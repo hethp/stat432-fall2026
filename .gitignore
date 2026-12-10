@@ -22,6 +22,8 @@
 # Keep only final-project files.
 /project/*
 !/project/final-report.pdf
+!/project/SKILL.md
+!/project/supplementary.pdf
 !/project/final-report.html
 !/project/appendix.pdf
 !/project/appendix.html
